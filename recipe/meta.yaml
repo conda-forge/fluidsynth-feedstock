@@ -16,12 +16,12 @@ build:
 
 requirements:
   build:
-    - {{ compiler('c') }}
     - {{ stdlib("c") }}
+    - {{ compiler('c') }}
     - {{ compiler('cxx') }}
     - cmake
     - ninja
-    - pkg-config
+    - pkgconf
   host:
     - alsa-lib    # [linux]
     - dbus        # [linux]
